@@ -7,7 +7,7 @@ export default defineConfig({
   server: {
     proxy: {
       // Any request starting with /api will be forwarded to the backend
-      '/api': 'http://localhost:5000',
+      '/api': 'http://localhost:5001',
     },
   },
 })

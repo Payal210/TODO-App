@@ -1,6 +1,8 @@
 import { useState, useEffect } from 'react';
 
-const API = `${import.meta.env.VITE_API_URL}/api/todos`;
+const API = import.meta.env.VITE_API_URL
+  ? `${import.meta.env.VITE_API_URL.replace(/\/$/, '')}/api/todos`
+  : '/api/todos';
 
 export default function App() {
   const [text, setText] = useState('');         // input box value

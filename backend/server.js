@@ -5,7 +5,7 @@ import mongoose from 'mongoose';
 
 const app = express();
 const MONGO_URI = process.env.MONGO_URI;
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 5001;
 const CLIENT_URL = process.env.CLIENT_URL || 'http://localhost:5173';
 
 console.log('MONGO_URI set:', !!MONGO_URI);
